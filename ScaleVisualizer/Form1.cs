@@ -31,6 +31,8 @@ namespace ScaleVisualizer
 
                 List<string> res = getResultList(tonic, scale);
 
+                Lbl_Result.Text = "Result: ";
+
                 foreach(string s in res) 
                 {
                     Lbl_Result.Text += s + " ";
